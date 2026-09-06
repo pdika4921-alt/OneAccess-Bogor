@@ -1,0 +1,13 @@
+{
+  "name": "oneaccess-bogor",
+  "version": "1.0.0",
+  "description": "Aplikasi Peminjaman Alker & Salker - Telkom Akses Bogor",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve -l 8080 -s .",
+    "start": "npx serve -s ."
+  },
+  "keywords": ["telkom", "alker", "salker", "peminjaman"],
+  "author": "PDika",
+  "license": "MIT"
+}
